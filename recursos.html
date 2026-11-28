@@ -1,0 +1,223 @@
+﻿<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Guías técnicas sobre drivers IEM, ecualización paramétrica, impedancia y videos explicativos.">
+  <title>Guías &amp; Recursos | Foro IEM</title>
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script>document.documentElement.setAttribute('data-theme', localStorage.getItem('resonance_acustico_tema') || 'light');</script>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="masthead-banner py-3 text-center">
+      <div class="container">
+        <a href="index.html" class="publication-title d-inline-block mb-1">Foro IEM</a>
+        <p class="publication-tagline mb-0">Reseñas, mediciones y comunidad de monitores intraurales</p>
+      </div>
+    </div>
+    <nav class="navbar navbar-expand-lg py-1" aria-label="Navegación principal">
+      <div class="container">
+        <a class="navbar-brand d-lg-none" href="index.html">Foro IEM</a>
+        <button class="navbar-toggler ms-auto" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Alternar navegación">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-between" id="menuPrincipal">
+          <ul class="navbar-nav gap-lg-2">
+            <li class="nav-item"><a class="nav-link" href="index.html">Todas las Historias</a></li>
+            <li class="nav-item"><a class="nav-link" href="catalogo.html">Reseñas IEM</a></li>
+            <li class="nav-item"><a class="nav-link" href="recursos.html">Guías &amp; Tecnología</a></li>
+            <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+            <li class="nav-item"><a class="nav-link" href="contacto.html">Enviar Reseña</a></li>
+          </ul>
+          <div class="d-flex align-items-center gap-2 my-2 my-lg-0">
+            <a href="contacto.html" class="btn btn-editorial">Escribir en el foro</a>
+            <button id="btnTema" class="btn btn-outline-editorial" type="button">Modo Oscuro</button>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="py-5 border-bottom border-subtle">
+      <div class="container">
+        <span class="kicker-tag d-block mb-2">DOCUMENTACIÓN TÉCNICA</span>
+        <h1 class="display-6 fw-bold mb-2">Guías de Audio Portátil y Glosario IEM</h1>
+        <p class="lead text-secondary-custom col-lg-8 mb-0">
+          Consulta los fundamentos necesarios para interpretar las reseñas del foro, ajustar tu ecualización y emparejar tus monitores con la fuente adecuada.
+        </p>
+      </div>
+    </section>
+
+    <section class="py-5">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-7">
+            <h2 class="h4 fw-bold mb-3">Preguntas Frecuentes y Módulos Técnicos</h2>
+
+            <div class="accordion custom-accordion mb-5" id="acordeonTecnico">
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#modulo1" aria-expanded="true" aria-controls="modulo1">
+                    1. ¿Cómo interpretar una gráfica de respuesta en frecuencia (20 Hz – 20 kHz)?
+                  </button>
+                </h3>
+                <div id="modulo1" class="accordion-collapse collapse show" data-bs-parent="#acordeonTecnico">
+                  <div class="accordion-body small text-secondary-custom">
+                    El eje horizontal representa las frecuencias desde los subgraves (20–60 Hz) hasta el aire de los agudos (10–20 kHz), mientras que el eje vertical mide la presión sonora en decibelios (dB). Una elevación entre 20 y 150 Hz aporta pegada y calidez; la región de 2 a 4 kHz controla la cercanía de las voces y guitarras.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#modulo2" aria-expanded="false" aria-controls="modulo2">
+                    2. Diferencias entre Drivers Dinámicos (DD), Armaduras Balanceadas (BA) y Planares
+                  </button>
+                </h3>
+                <div id="modulo2" class="accordion-collapse collapse" data-bs-parent="#acordeonTecnico">
+                  <div class="accordion-body small text-secondary-custom">
+                    Los <strong>Drivers Dinámicos (DD)</strong> mueven mayor volumen de aire y ofrecen una caída natural en graves. Las <strong>Armaduras Balanceadas (BA)</strong> son compactas y sobresalen en resolución de medios y agudos. Los <strong>Planares Magnéticos</strong> emplean una membrana ultrafina suspendida entre imanes, logrando transitorios muy rápidos y baja distorsión.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#modulo3" aria-expanded="false" aria-controls="modulo3">
+                    3. Impacto del material y apertura de las almohadillas (Ear Tips)
+                  </button>
+                </h3>
+                <div id="modulo3" class="accordion-collapse collapse" data-bs-parent="#acordeonTecnico">
+                  <div class="accordion-body small text-secondary-custom">
+                    Un sellado incompleto provoca pérdida inmediata de subgraves. Las almohadillas de apertura estrecha concentran los graves y suavizan agudos, mientras que las de apertura ancha favorecen la sensación de escena abierta y claridad superior.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#modulo4" aria-expanded="false" aria-controls="modulo4">
+                    4. ¿Cuándo es necesario usar un DAC/Amp dedicado?
+                  </button>
+                </h3>
+                <div id="modulo4" class="accordion-collapse collapse" data-bs-parent="#acordeonTecnico">
+                  <div class="accordion-body small text-secondary-custom">
+                    La mayoría de IEMs tienen alta sensibilidad y alcanzan buen volumen en cualquier teléfono o PC; sin embargo, un dongle DAC con baja impedancia de salida (&lt; 1 &Omega;) elimina el siseo de fondo y evita cambios tonales en IEMs multi-driver de baja impedancia.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#modulo5" aria-expanded="false" aria-controls="modulo5">
+                    5. Introducción a la Ecualización Paramétrica (PEQ)
+                  </button>
+                </h3>
+                <div id="modulo5" class="accordion-collapse collapse" data-bs-parent="#acordeonTecnico">
+                  <div class="accordion-body small text-secondary-custom">
+                    A diferencia de un ecualizador gráfico fijo, el PEQ permite elegir la frecuencia exacta (Hz), la ganancia (dB) y el ancho de banda (factor Q), corrigiendo resonancias específicas del canal auditivo sin afectar bandas vecinas.
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <h2 class="h4 fw-bold mb-3">¿Qué son los Monitores In-Ear?</h2>
+
+            <div class="editorial-card p-3 mb-4">
+              <div class="ratio ratio-16x9 rounded overflow-hidden mb-3">
+                <iframe src="https://www.youtube.com/embed/P7oEKXINUdc" title="¿Qué son los Monitores In-Ear?" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+              </div>
+              <p class="small text-secondary-custom mb-0">
+                Qué diferencia a un monitor in-ear de los audífonos convencionales y cómo funciona su aislamiento pasivo.
+              </p>
+            </div>
+
+            <div class="editorial-card p-3">
+              <div class="ratio ratio-16x9 rounded overflow-hidden mb-3">
+                <iframe src="https://www.youtube.com/embed/W0BX-7zYDfU" title="Guía de monitores IEM" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+              </div>
+              <p class="small text-secondary-custom mb-0">
+                Cómo elegir tus primeros IEM según el tipo de música, ajuste y fuente de audio.
+              </p>
+            </div>
+          </div>
+
+          <aside class="col-lg-5 sidebar-divider ps-lg-4">
+            <div class="editorial-card p-4 mb-4">
+              <span class="kicker-tag d-block mb-2">REFERENCIA RÁPIDA</span>
+              <h3 class="h4 fw-bold mb-3">Tabla de Bandas de Frecuencia</h3>
+              <div class="table-responsive">
+                <table class="table table-sm custom-table mb-0 small">
+                  <thead>
+                    <tr>
+                      <th>Banda</th>
+                      <th>Rango</th>
+                      <th>Efecto audible</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Subgrave</td>
+                      <td class="mono-label">20–60 Hz</td>
+                      <td>Profundidad física y retumbo limpio</td>
+                    </tr>
+                    <tr>
+                      <td>Grave medio</td>
+                      <td class="mono-label">60–250 Hz</td>
+                      <td>Pegada de bombo y cuerpo del bajo</td>
+                    </tr>
+                    <tr>
+                      <td>Medios bajos</td>
+                      <td class="mono-label">250–800 Hz</td>
+                      <td>Calidez en voces masculinas y pianos</td>
+                    </tr>
+                    <tr>
+                      <td>Presencia</td>
+                      <td class="mono-label">2–5 kHz</td>
+                      <td>Claridad vocal y ataque de guitarras</td>
+                    </tr>
+                    <tr>
+                      <td>Brillo / Aire</td>
+                      <td class="mono-label">8–16 kHz</td>
+                      <td>Detalle de platillos y escena abierta</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <div class="editorial-card p-4">
+              <span class="kicker-tag d-block mb-2">REGLA DEL OCTAVO</span>
+              <h3 class="h4 fw-bold mb-2">Compatibilidad de Impedancia</h3>
+              <p class="small text-secondary-custom mb-3">
+                Para conservar la respuesta de frecuencia original de un IEM, la impedancia de salida de tu fuente debe ser al menos <strong>8 veces menor</strong> que la impedancia del auricular.
+              </p>
+              <div class="stat-box p-3 small mono-label">
+                Ejemplo: IEM de 16 &Omega; &rarr; Fuente recomendada &le; 2.0 &Omega;
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer py-4">
+    <div class="container text-center">
+      <p class="mb-1 fw-semibold editorial-title">Foro IEM</p>
+      <p class="small text-secondary-custom mb-0">Archivo comunitario de reseñas y mediciones de monitores intraurales &middot; Proyecto Web Final (HTML5, CSS3, Bootstrap 5 y JS).</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

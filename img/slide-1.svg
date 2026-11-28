@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320">
+  
+  <g stroke="#2a313d" stroke-width="1">
+    <line x1="60" y1="60" x2="540" y2="60" /><line x1="60" y1="120" x2="540" y2="120" />
+    <line x1="60" y1="180" x2="540" y2="180" /><line x1="60" y1="240" x2="540" y2="240" />
+  </g>
+  <path d="M60 135 Q140 125 220 175 T390 120 T540 165" fill="none" stroke="#d98a3c" stroke-width="4" />
+  <path d="M60 155 Q150 150 230 180 T400 105 T540 140" fill="none" stroke="#6e9e7e" stroke-width="3" stroke-dasharray="7 5" />
+  <text x="60" y="280" fill="#9da6b5" font-family="monospace" font-size="14">20 Hz          200 Hz          2 kHz          20 kHz</text>
+</svg>
