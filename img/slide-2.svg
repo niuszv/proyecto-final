@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320">
-  
-  <rect x="130" y="110" width="150" height="100" rx="28" fill="#232934" stroke="#d98a3c" stroke-width="3" />
-  <rect x="280" y="135" width="75" height="50" rx="8" fill="#2d3543" stroke="#9da6b5" stroke-width="2" />
-  <ellipse cx="385" cy="160" rx="45" ry="52" fill="none" stroke="#6e9e7e" stroke-width="4" />
-  <text x="130" y="255" fill="#9da6b5" font-family="monospace" font-size="14">CÁPSULA ACÚSTICA → BOQUILLA (6.0 mm) → EAR TIP</text>
-</svg>
