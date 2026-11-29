@@ -1,5 +1,5 @@
 // =========================================================
-// BASE DE DATOS ÚNICA DE LOS 13 IEMs (FORO IEM)
+// 1. BASE DE DATOS DE LOS 13 MONITORES INTRAURALES (FORO IEM)
 // =========================================================
 const IEMS_DATA = [
   {
@@ -13,7 +13,7 @@ const IEMS_DATA = [
     tier: "highend",
     featured: true,
     badge: "Flagship Meta · 10 Drivers",
-    shortDesc: "2DD + 8BA (Sonion E50D + Knowles). Escena abierta, extensión de agudos ejemplar y subgrave articulado.",
+    shortDesc: "2DD + 8BA (Sonion E50D + Knowles). Escena abierta, extensión de agudos muy limpia y subgrave articulado.",
     tags: ["16 Ω", "103 dB", "Meta Neutral"],
     photo: "img/iems/xenns-mangird-top-pro.webp",
     fallbackImage: "img/iems/xenns-mangird-top-pro.svg",
@@ -27,22 +27,22 @@ const IEMS_DATA = [
     },
     signature: "Neutral / Meta-Tuned U-Shaped",
     summary:
-      "Referencia del perfil Meta alrededor de $500. Combina subgraves profundos con agudos bien extendidos y una escena amplia.",
+      "Uno de los exponentes más sólidos del tuning Meta alrededor de $500. Baja con autoridad en el subgrave sin ensuciar los medios y estira los agudos con mucha naturalidad.",
     soundDetails: {
-      bass: "Subgrave elevado y articulado que baja sin esfuerzo por debajo de 50 Hz, con un medio-grave limpio que evita emborronamiento.",
-      mids: "Transparentes y bien separados. Reproducen matices vocales y capas instrumentales complejas con claridad.",
-      treble: "Extensión amplia con valle suave en 6 kHz y aire en 8–15 kHz, aportando amplitud sin estridencia."
+      bass: "El subgrave tiene presencia real por debajo de 50 Hz y buena textura. El medio-grave está recortado adrede para dejar respirar las voces.",
+      mids: "Muy limpios y sin coloración extraña. Las guitarras acústicas y las voces femeninas mantienen su timbre natural incluso en mezclas cargadas.",
+      treble: "Sube con soltura hacia la zona de aire (10–15 kHz), pero el valle suave alrededor de 6 kHz evita fatiga en platillos."
     },
     pros: [
-      "Escena sonora amplia y profunda con separación instrumental de alto nivel",
-      "Extensión de agudos y timbre muy limpios",
-      "Articulación profunda de subgraves y buena definición vocal",
-      "Cable modular ergonómico con bloqueo y 9 pares de puntas incluidos"
+      "Escena sonora amplia y separación instrumental muy fácil de seguir",
+      "Agudos extendidos con timbre natural y sin brillo metálico",
+      "Subgrave profundo, rápido y bien controlado",
+      "Cable modular con seguro mecánico y 9 pares de ear tips incluidos"
     ],
     cons: [
-      "Poco impacto en medio-grave (recorte típico del perfil Meta)",
-      "Puede sonar algo brillante en grabaciones modernas muy agresivas",
-      "Carcasas de resina de tamaño medio-grande"
+      "Falta algo de peso en el medio-grave para rock clásico o baterías secas",
+      "En grabaciones modernas muy brillantes puede sentirse algo filoso",
+      "Cápsulas de resina de tamaño medio-grande"
     ],
     curvePoints: "0,74 45,76 90,96 140,102 200,98 260,74 320,78 370,62 420,76"
   },
@@ -57,7 +57,7 @@ const IEMS_DATA = [
     tier: "highend",
     featured: false,
     badge: "Híbrido · 2DD + 4BA Knowles",
-    shortDesc: "Carcasa de aluminio anodizado, agudos muy detallados, gran escena espacial y precisión en FPS.",
+    shortDesc: "Chasis de aluminio anodizado, microdetalle marcado en agudos, gran escena y precisión direccional en FPS.",
     tags: ["18 Ω", "101 dB", "Neutral Brillante"],
     photo: "img/iems/thieaudio-hype-4-mk-ii.webp",
     fallbackImage: "img/iems/thieaudio-hype-4-mk-ii.svg",
@@ -71,22 +71,22 @@ const IEMS_DATA = [
     },
     signature: "Neutral Brillante / Analítico Espacial",
     summary:
-      "A diferencia del Hype 4 original, la revisión Mk II apuesta por el detalle técnico, el aire y el posicionamiento espacial en chasis de aluminio.",
+      "Frente al Hype 4 original más cálido, este Mk II cambia a carcasa de aluminio y prioriza nitidez, aire superior y posicionamiento espacial.",
     soundDetails: {
-      bass: "Subgrave limpio y veloz, con un medio-grave seco que prioriza textura sobre peso.",
-      mids: "Neutros, ligeramente frescos y rápidos, con buena separación en mezclas densas.",
-      treble: "Protagonizado por el tweeter Knowles RAD-33518: gran aire, microdetalle y precisión direccional en juegos FPS."
+      bass: "Subgrave rápido y seco. No busca retumbar de más, sino marcar la textura del bajo con ataque limpio.",
+      mids: "Neutros y ligeramente frescos. Separan bien capas instrumentales sin añadir gordura artificial.",
+      treble: "El tweeter Knowles RAD-33518 saca a relucir microdetalles y colas de reverberación, además de dar pistas muy claras en shooters."
     },
     pros: [
-      "Recuperación de microdetalles muy alta en el registro superior",
-      "Escena amplia con buen posicionamiento direccional en FPS",
-      "Construcción sólida en aluminio anodizado y cable robusto",
-      "Buena extensión de subgraves con ataque rápido"
+      "Recuperación de microdetalle muy alta en la zona superior",
+      "Imagen estéreo precisa para ubicar pasos y disparos en FPS",
+      "Carcasa de aluminio anodizado bien construida y cable firme",
+      "Subgrave veloz que nunca tapa los medios"
     ],
     cons: [
-      "Tonalidad más seca y fría que el Hype 4 original",
-      "Menor pegada en medio-grave para rock o electrónica pesada",
-      "Puede resultar brillante en pistas con mucha energía en agudos"
+      "Perfil más frío y analítico que el Hype 4 de primera generación",
+      "Poca pegada en medio-grave para electrónica pesada",
+      "Puede cansar en pistas mal masterizadas o con mucha carga de platillos"
     ],
     curvePoints: "0,82 45,84 90,98 140,104 200,98 260,72 320,64 370,56 420,78"
   },
@@ -101,7 +101,7 @@ const IEMS_DATA = [
     tier: "highend",
     featured: true,
     badge: "Cult Classic · Híbrido (2DD + 6BA)",
-    shortDesc: "2DD + 6BA en aluminio mecanizado. Graves expansivos con impacto, voces claras y cable modular con bloqueo.",
+    shortDesc: "2DD + 6BA en aluminio mecanizado. Graves con pegada física, voces claras y cable modular con bloqueo.",
     tags: ["13 Ω", "104 dB", "V-Shaped"],
     photo: "img/iems/xenns-mangird-tea-pro.webp",
     fallbackImage: "img/iems/xenns-mangird-tea-pro.svg",
@@ -115,22 +115,22 @@ const IEMS_DATA = [
     },
     signature: "V-Shaped / Expansivo y Divertido",
     summary:
-      "Combina carcasas de aluminio mecanizado con una afinación en V enérgica, subgraves profundos con pegada y agudos definidos.",
+      "Un híbrido con carácter enérgico en chasis de aluminio mecanizado: pega duro abajo, mantiene las voces al frente y no pierde detalle arriba.",
     soundDetails: {
-      bass: "Elevación notable bajo 200 Hz con subgrave extendido y pegada firme sin invadir los medios inferiores.",
-      mids: "Limpios y con realce en medios-superiores que proyecta voces al frente con buena inteligibilidad.",
-      treble: "Brillante y detallado en platillos; en mezclas agresivas puede mostrar sibilancia puntual."
+      bass: "Refuerzo claro bajo 200 Hz. El doble dinámico da cuerpo al bombo y baja profundo sin emborronar la zona vocal.",
+      mids: "Medios limpios con un empujón bien medido en medios superiores que da presencia a voces y guitarras eléctricas.",
+      treble: "Definido y con buen brillo; en grabaciones muy agresivas puede asomar algo de sibilancia en las eses."
     },
     pros: [
-      "Agudos detallados y precisos",
-      "Graves expansivos y con buena pegada",
-      "Perfil versátil para electrónica, rock y pop",
-      "Chasis de aluminio bien acabado y paquete completo de accesorios"
+      "Graves con pegada física y buena extensión en subgrave",
+      "Agudos nítidos que mantienen vivo el detalle",
+      "Muy disfrutable con electrónica, rock, pop y bandas sonoras",
+      "Construcción metálica sólida y cable modular con seguro"
     ],
     cons: [
-      "Sibilancia ocasional en grabaciones brillantes",
-      "Medios-graves ligeramente contenidos en calidez",
-      "Boquilla algo ancha para canales auditivos pequeños"
+      "Puede mostrar sibilancia puntual en pistas brillantes",
+      "Medios bajos algo contenidos en calidez",
+      "Boquilla un poco ancha si tienes canales auditivos estrechos"
     ],
     curvePoints: "0,75 45,62 90,70 140,102 200,106 260,72 320,66 370,58 420,82"
   },
@@ -145,7 +145,7 @@ const IEMS_DATA = [
     tier: "midfi",
     featured: true,
     badge: "Meta-Tuned · 1DD + 6BA",
-    shortDesc: "Afinación meta equilibrada con subgrave profundo, medios limpios y excelente imagen espacial para gaming.",
+    shortDesc: "Tuning cercano al objetivo Meta con subgrave limpio, medios claros e imagen espacial precisa para gaming.",
     tags: ["23 Ω", "105 dB", "Meta Neutral"],
     photo: "img/iems/kiwi-ears-astral.webp",
     fallbackImage: "img/iems/kiwi-ears-astral.svg",
@@ -159,21 +159,21 @@ const IEMS_DATA = [
     },
     signature: "Neutral / Meta-Tuned",
     summary:
-      "Destaca por su rendimiento en gaming competitivo y su afinación cercana al objetivo Meta, con subgrave limpio y alta resolución.",
+      "Sigue de cerca la curva Meta moderna: subgrave firme sin barro, voces transparentes y una escena muy ordenada tanto para música como para FPS.",
     soundDetails: {
-      bass: "Subgrave extendido y firme que cae limpiamente hacia el medio-grave sin coloración.",
-      mids: "Neutros, claros y articulados, con buena separación vocal e instrumental.",
-      treble: "Enérgico y resolutivo en agudos superiores, destacando microdetalles y pistas direccionales."
+      bass: "El subgrave baja con autoridad y cae rápido hacia los 200 Hz, dejando el medio-grave muy despejado.",
+      mids: "Neutros y bien articulados. Las voces no suenan hundidas ni congestionadas.",
+      treble: "Con bastante chispa alrededor de 10 kHz, lo que resalta microdetalles y efectos espaciales en juegos."
     },
     pros: [
-      "Imagen espacial y separación muy precisas para gaming competitivo",
-      "Subgrave profundo y limpio sin contaminar los medios",
-      "Buen nivel de detalle técnico"
+      "Separación e imagen espacial sobresalientes en gaming competitivo",
+      "Subgrave profundo que no invade el rango medio",
+      "Buen nivel de resolución para su rango de precio"
     ],
     cons: [
-      "Medio-grave delgado que resta algo de cuerpo a guitarras",
-      "Energía alrededor de 10 kHz puede cansar a oídos sensibles",
-      "Puntas de silicona de serie sencillas"
+      "El recorte en medio-grave resta algo de cuerpo a guitarras rítmicas",
+      "El pico en 10 kHz puede resultar intenso para oídos sensibles",
+      "Las ear tips de silicona incluidas son bastante básicas"
     ],
     curvePoints: "0,72 45,76 90,98 140,104 200,100 260,74 320,72 370,54 420,78"
   },
@@ -188,7 +188,7 @@ const IEMS_DATA = [
     tier: "midfi",
     featured: false,
     badge: "Dual-Purpose · Switch",
-    shortDesc: "Carcasa metálica con switch de graves real: modo cálido con pegada para música y modo limpio para FPS.",
+    shortDesc: "Carcasa metálica con switch de graves real: perfil cálido con pegada para música y modo limpio para FPS.",
     tags: ["24 Ω", "104 dB", "V-Shaped Dual"],
     photo: "img/iems/ziigaat-arete-2.webp",
     fallbackImage: "img/iems/ziigaat-arete-2.svg",
@@ -202,22 +202,22 @@ const IEMS_DATA = [
     },
     signature: "V-Shaped Cálido (Switch ON) / Analítico FPS (Switch OFF)",
     summary:
-      "Pensado para alternar entre música y shooters competitivos mediante un switch físico que modifica la respuesta en graves.",
+      "Un IEM pensado para quienes alternan entre sesiones de música y shooters competitivos gracias a un switch físico que sí cambia el carácter del grave.",
     soundDetails: {
-      bass: "Con switch ON ofrece cuerpo y pegada en baterías y bajos; en OFF reduce la calidez manteniendo extensión limpia.",
-      mids: "Voces naturales; en modo OFF limpia los medios-bajos para resaltar pasos y efectos sutiles en juegos.",
-      treble: "Drivers Knowles que aportan aire y definición en platillos sin picos estridentes."
+      bass: "Con el switch activo suma cuerpo y golpe en baterías; al apagarlo limpia la zona baja y deja un subgrave más contenido.",
+      mids: "Voces naturales y sin velos. En modo OFF despeja los medios bajos para que los pasos no se mezclen con explosiones.",
+      treble: "Drivers Knowles bien domados: buen aire y definición en platillos sin llegar a ser estridentes."
     },
     pros: [
-      "Switch de graves funcional con dos perfiles bien diferenciados",
-      "Graves con buen control y textura",
-      "Carcasas metálicas sólidas y puntas de silicona líquida incluidas",
-      "Agudos aireados sin sibilancia"
+      "Switch de graves que realmente entrega dos perfiles útiles",
+      "Buen control y textura en el extremo grave",
+      "Chasis metálico resistente con ear tips de silicona líquida",
+      "Agudos aireados y libres de sibilancia"
     ],
     cons: [
-      "Cable de serie delgado",
-      "Conector modular sin seguro roscado",
-      "Switch DIP pequeño que requiere herramienta para accionarse"
+      "Cable de serie algo fino para el precio",
+      "El conector modular no tiene rosca de seguridad",
+      "El switch DIP es diminuto y requiere herramienta para moverlo"
     ],
     curvePoints: "0,72 45,60 90,68 140,96 200,98 260,74 320,70 370,66 420,86"
   },
@@ -232,7 +232,7 @@ const IEMS_DATA = [
     tier: "midfi",
     featured: false,
     badge: "All-Rounder · Híbrido",
-    shortDesc: "1DD + 3BA Knowles en carcasa metálica. Timbre transparente, aire natural y agudos sin fatiga.",
+    shortDesc: "1DD + 3BA Knowles en carcasa metálica. Timbre natural, buen aire y agudos suaves para escuchar horas.",
     tags: ["20 Ω", "105 dB", "Balanceado"],
     photo: "img/iems/ziigaat-odyssey-2.webp",
     fallbackImage: "img/iems/ziigaat-odyssey-2.svg",
@@ -246,22 +246,22 @@ const IEMS_DATA = [
     },
     signature: "Neutral Balanceado / V-Shaped Sutil",
     summary:
-      "Un todoterreno en carcasa metálica que prioriza coherencia, aire y naturalidad tímbrica para sesiones largas sin fatiga.",
+      "Un todoterreno muy agradecido en chasis metálico: no busca impresionar con picos artificiales, sino sonar coherente y cómodo durante horas.",
     soundDetails: {
-      bass: "Tenso, rápido y controlado. Extiende bien en subgrave sin invadir el rango medio.",
-      mids: "Transparentes y limpios, con buena naturalidad en voces e instrumentos acústicos.",
-      treble: "Articulado y suave hacia los 15 kHz para evitar fatiga auditiva."
+      bass: "Rápido, tenso y sin exceso de grasa. Cumple en subgrave sin invadir el resto de la mezcla.",
+      mids: "Transparentes y bien integrados con los drivers BA, logrando voces creíbles e instrumentos acústicos limpios.",
+      treble: "Suave y bien medido hacia los 15 kHz, ideal si te fatigan los audífonos demasiado brillantes."
     },
     pros: [
-      "Balance tonal versátil para casi cualquier género",
-      "Timbre natural con buena sensación de aire",
-      "Carcasas metálicas ligeras y cómodas",
-      "Agudos suaves y libres de estridencia"
+      "Perfil equilibrado que funciona bien con casi cualquier género",
+      "Timbre natural y sensación de aire sin picos agresivos",
+      "Cápsulas metálicas ligeras y muy cómodas",
+      "Cero fatiga auditiva en sesiones largas"
     ],
     cons: [
-      "Cable de trenzado suelto",
-      "Conector modular sin bloqueo mecánico",
-      "Medio-grave contenido para quienes buscan un perfil muy cálido"
+      "El trenzado del cable de serie es algo suelto",
+      "Conector modular sin seguro de bloqueo",
+      "Puede sentirse algo ligero de graves si vienes de firmas cálidas"
     ],
     curvePoints: "0,84 45,80 90,88 140,100 200,98 260,76 320,75 370,74 420,94"
   },
@@ -276,7 +276,7 @@ const IEMS_DATA = [
     tier: "midfi",
     featured: false,
     badge: "All-BA · 8 Drivers",
-    shortDesc: "8 Balanced Armatures con aislamiento pasivo extremo, medios expresivos, gran claridad y cable trenzado SPC.",
+    shortDesc: "8 Balanced Armatures con aislamiento pasivo muy alto, medios expresivos, gran claridad y cable SPC.",
     tags: ["18 Ω", "112 dB", "Analítico"],
     photo: "img/iems/kiwi-ears-orchestra-lite.webp",
     fallbackImage: "img/iems/kiwi-ears-orchestra-lite.svg",
@@ -290,21 +290,21 @@ const IEMS_DATA = [
     },
     signature: "Neutral Analítico / W-Shaped Suave",
     summary:
-      "Monitor puro de 8 armaduras balanceadas que combina aislamiento pasivo muy alto, transparencia en medios y un cable trenzado destacado.",
+      "Un clásico 100 % Balanced Armature que brilla por sus medios abiertos, su velocidad en pasajes complejos y un aislamiento pasivo sobresaliente.",
     soundDetails: {
-      bass: "Rápido y articulado. Menor impacto físico que un driver dinámico, pero muy limpio en pasajes rápidos.",
-      mids: "Su punto más fuerte: neutrales, transparentes y con gran claridad en voces y cuerdas.",
-      treble: "Ligero y nítido, con buen brillo sin timbre metálico."
+      bass: "Ágil y articulado. No mueve tanto aire como un driver dinámico, pero sigue líneas rápidas de bajo sin despeinarse.",
+      mids: "La joya del conjunto: voces, pianos y cuerdas tienen presencia, textura y separación ejemplar.",
+      treble: "Nítido y ligero, con buen brillo y sin el timbre metálico típico de configuraciones BA antiguas."
     },
     pros: [
-      "Medios expresivos y agudos limpios",
-      "Alta velocidad y separación instrumental",
-      "Excelente aislamiento pasivo gracias a su carcasa sellada",
-      "Cable trenzado SPC de muy buena calidad"
+      "Medios expresivos y muy limpios para música vocal e instrumental",
+      "Velocidad de transitorios y separación de capas destacables",
+      "Aislamiento pasivo excelente al tener carcasa completamente sellada",
+      "Cable trenzado SPC grueso y sin efecto memoria"
     ],
     cons: [
-      "Estuche de transporte muy ajustado",
-      "Al no tener ventilación puede generar presión en sesiones largas"
+      "El estuche incluido queda bastante justo",
+      "La falta de ventilación puede generar sensación de presión tras un par de horas"
     ],
     curvePoints: "0,92 45,88 90,94 140,96 200,90 260,74 320,76 370,68 420,88"
   },
@@ -319,7 +319,7 @@ const IEMS_DATA = [
     tier: "midfi",
     featured: false,
     badge: "Tribrid MEMS · Gaming",
-    shortDesc: "1DD + 4BA + tweeter MEMS con faceplate de titanio puro. Posicionamiento FPS quirúrgico y accesorios Q-Lock.",
+    shortDesc: "1DD + 4BA + tweeter MEMS con faceplate de titanio. Posicionamiento quirúrgico en FPS y cable Q-Lock.",
     tags: ["43 Ω", "113 dB", "Referencia FPS"],
     photo: "img/iems/dunu-prs6.webp",
     fallbackImage: "img/iems/dunu-prs6.svg",
@@ -333,21 +333,21 @@ const IEMS_DATA = [
     },
     signature: "Mild Reference / Especialista Gaming FPS",
     summary:
-      "Primer tribrid con tweeter MEMS de DUNU. Afinación limpia, orgánica y sin fatiga, optimizada para shooters competitivos.",
+      "Primer tribrid de DUNU con tweeter MEMS. Apuesta por una respuesta limpia y contenida abajo para que ningún efecto tape los detalles finos.",
     soundDetails: {
-      bass: "Medio-grave lineal y contenido para no enmascarar detalles sutiles como pasos o recargas.",
-      mids: "Realce saludable en 2–3 kHz con timbre natural para separar capas de audio simultáneas.",
-      treble: "Buena extensión hasta 10 kHz con caída controlada posterior: detalle nítido sin fatiga."
+      bass: "Medio-grave lineal y muy contenido: evita que explosiones o bombos enmascaren pasos y recargas.",
+      mids: "Realce limpio entre 2 y 3 kHz que ayuda a distinguir varias fuentes sonoras al mismo tiempo.",
+      treble: "El tweeter MEMS entrega definición clara hasta 10 kHz y luego cae con suavidad para no cansar."
     },
     pros: [
-      "Posicionamiento espacial muy preciso en juegos FPS",
-      "Implementación MEMS limpia y libre de fatiga",
-      "Faceplate de titanio puro y buena ergonomía",
-      "Accesorios completos con puntas DUNU S&S y cable Q-Lock roscado"
+      "Posicionamiento direccional muy preciso en shooters competitivos",
+      "Tweeter MEMS bien integrado, sin estridencia ni fatiga",
+      "Faceplate de titanio puro y ajuste ergonómico",
+      "Incluye puntas DUNU S&S y cable modular Q-Lock con rosca"
     ],
     cons: [
-      "Graves contenidos con poca pegada para electrónica o hip-hop",
-      "Menor dinamismo musical frente a opciones todoterreno"
+      "Graves demasiado contenidos para hip-hop o electrónica",
+      "Menos divertido para escucha casual frente a híbridos en V"
     ],
     curvePoints: "0,90 45,88 90,92 140,94 200,90 260,74 320,76 370,82 420,104"
   },
@@ -362,7 +362,7 @@ const IEMS_DATA = [
     tier: "midfi",
     featured: false,
     badge: "Quadbrid · 4 Tecnologías",
-    shortDesc: "1DD + 1BA + 1 Micro-Planar + 1 PZT bajo objetivo Harman 2019 con gran extensión y separación.",
+    shortDesc: "1DD + 1BA + 1 Micro-Planar + 1 PZT bajo curva Harman 2019 con gran extensión y separación.",
     tags: ["7.2 Ω", "120 dB/Vrms", "Harman V-Shape"],
     photo: "img/iems/simgot-supermix-4.webp",
     fallbackImage: "img/iems/simgot-supermix-4.svg",
@@ -376,20 +376,20 @@ const IEMS_DATA = [
     },
     signature: "Harman 2019 / V-Shaped Técnico",
     summary:
-      "Integra cuatro tecnologías de transductor distintas por $149 siguiendo la curva Harman 2019 con gran extensión en extremos.",
+      "Combina cuatro tipos distintos de driver por $149 siguiendo la curva Harman 2019: subgrave limpio, voces adelantadas y agudos muy rápidos.",
     soundDetails: {
-      bass: "Subgrave profundo y limpio con transición controlada hacia los medios.",
-      mids: "Claros y adelantados en la zona vocal superior siguiendo el objetivo Harman.",
-      treble: "Aireado y rápido gracias al conjunto micro-planar y piezoeléctrico."
+      bass: "Subgrave profundo y controlado que corta limpio antes de entrar en los medios bajos.",
+      mids: "Claros y con presencia marcada en el registro vocal superior, muy fiel al objetivo Harman.",
+      treble: "El conjunto micro-planar y piezoeléctrico aporta rapidez y detalle fino en platillos."
     },
     pros: [
-      "Arquitectura Quadbrid inusual en su rango de precio",
-      "Buena extensión en subgraves y agudos con alto detalle",
-      "Muy fácil de mover en volumen"
+      "Arquitectura Quadbrid poco habitual en este rango de precio",
+      "Buena extensión en ambos extremos y separación limpia",
+      "Alcanza buen volumen sin pedir mucha potencia"
     ],
     cons: [
-      "Impedancia muy baja (7.2 Ω): exige fuente con impedancia de salida < 1 Ω",
-      "Puede sonar intenso en agudos a volúmenes altos"
+      "Impedancia muy baja (7.2 Ω): requiere dongle con salida < 1 Ω para no alterar el perfil",
+      "Puede sonar algo brillante si subes mucho el volumen"
     ],
     curvePoints: "0,70 45,74 90,96 140,104 200,98 260,68 320,66 370,60 420,80"
   },
@@ -404,7 +404,7 @@ const IEMS_DATA = [
     tier: "midfi",
     featured: false,
     badge: "Basshead · 1DD 10mm",
-    shortDesc: "Driver dinámico de 10mm diseñado para amantes de graves masivos con medios cálidos y voces naturales.",
+    shortDesc: "Driver dinámico de 10mm pensado para amantes de graves contundentes con medios cálidos y cero fatiga.",
     tags: ["20 Ω", "102 dB", "Basshead"],
     photo: "img/iems/ziigaat-thunder.webp",
     fallbackImage: "img/iems/ziigaat-thunder.svg",
@@ -418,21 +418,21 @@ const IEMS_DATA = [
     },
     signature: "Basshead / V-Shaped Cálido",
     summary:
-      "Single-DD enfocado en graves profundos y cálidos por debajo de $150, manteniendo voces orgánicas y agudos suaves.",
+      "Un single-DD sin complejos para quien prioriza pegada y cuerpo en graves por debajo de $150, acompañado de agudos relajados.",
     soundDetails: {
-      bass: "Plataforma elevada de subgraves y medio-grave con mucho cuerpo para bombos y bajos.",
-      mids: "Cálidos y orgánicos, aportando peso a guitarras y voces sin sonar huecos.",
-      treble: "Suave y con caída progresiva pasado los 8 kHz; cero fatiga."
+      bass: "Elevación generosa tanto en subgrave como en medio-grave: da peso real a bombos, sintes y líneas de bajo.",
+      mids: "Cálidos y con cuerpo, evitando que las voces queden delgadas frente a semejante base rítmica.",
+      treble: "Suave y con caída progresiva pasado los 8 kHz; puedes escucharlo alto sin que lastime."
     },
     pros: [
-      "Respuesta de graves contundente con buena extensión",
-      "Tonalidad cálida y agradable en medios",
-      "Carcasas ligeras, compactas y estuche espacioso"
+      "Graves contundentes, profundos y con buena pegada física",
+      "Tonalidad cálida y agradable para escuchar música relajado",
+      "Cápsulas compactas, ligeras y con estuche amplio"
     ],
     cons: [
-      "Cable fino propenso a enredarse",
-      "Menor sensación de aire en agudos superiores",
-      "Puede sonar demasiado grueso en grabaciones ya cálidas"
+      "Cable fino que tiende a enredarse con facilidad",
+      "Poca sensación de aire en los agudos más altos",
+      "En grabaciones ya cálidas puede sonar algo grueso"
     ],
     curvePoints: "0,55 45,52 90,62 140,94 200,98 260,78 320,82 370,92 420,115"
   },
@@ -447,7 +447,7 @@ const IEMS_DATA = [
     tier: "budget",
     featured: true,
     badge: "Rey Sub-$100 · Híbrido",
-    shortDesc: "1DD + 3BA con afinación musical en V suave, graves texturizados y cable modular intercambiable.",
+    shortDesc: "1DD + 3BA con tuning musical en V suave, graves elásticos y cable modular con puntas de 3.5mm y 4.4mm.",
     tags: ["32 Ω", "109 dB", "V-Shaped"],
     photo: "img/iems/juzear-defiant.webp",
     fallbackImage: "img/iems/juzear-defiant.svg",
@@ -461,21 +461,21 @@ const IEMS_DATA = [
     },
     signature: "V-Shaped Musical / Envolvente",
     summary:
-      "Uno de los híbridos más equilibrados por debajo de $100: graves dinámicos con cuerpo, voces presentes y cable modular de serie.",
+      "Uno de los híbridos más redondos por $99: graves con buen cuerpo, voces bien plantadas y un cable modular que suele verse en gamas más caras.",
     soundDetails: {
-      bass: "Subgrave profundo y medio-grave con pegada elástica, manteniendo limpieza hacia los medios.",
-      mids: "Ligeramente cálidos con buena proyección vocal para rock, pop y bandas sonoras.",
-      treble: "Suaves pero con brillo suficiente para dar aire sin sibilancia."
+      bass: "Subgrave profundo y medio-grave elástico que da ritmo sin tapar las guitarras ni las voces.",
+      mids: "Ligeramente cálidos y con buena proyección vocal para pop, rock y bandas sonoras.",
+      treble: "Suaves, con el brillo justo para dar claridad sin caer en sibilancias molestas."
     },
     pros: [
-      "Relación calidad-precio destacada por $99 USD",
-      "Cable modular con puntas de 3.5mm y 4.4mm incluido",
-      "Firma musical fácil de disfrutar en todo tipo de géneros",
-      "Carcasa ergonómica y ligera"
+      "Excelente relación calidad-precio por $99 USD",
+      "Incluye cable modular con conectores de 3.5mm y 4.4mm",
+      "Firma musical versátil que se lleva bien con casi toda tu biblioteca",
+      "Carcasa cómoda y ligera"
     ],
     cons: [
-      "Resolución menor frente a híbridos de $250+",
-      "Escena sonora de amplitud moderada"
+      "Un paso por detrás en microdetalle frente a híbridos de $250+",
+      "Escena sonora de amplitud media"
     ],
     curvePoints: "0,68 45,62 90,72 140,96 200,96 260,72 320,74 370,70 420,88"
   },
@@ -490,7 +490,7 @@ const IEMS_DATA = [
     tier: "budget",
     featured: false,
     badge: "Budget Ref · 1DD",
-    shortDesc: "Evolución madura y equilibrada tipo referencia con subgrave extendido, gran ergonomía y faceplate de aluminio.",
+    shortDesc: "Revisión más lineal y controlada con subgrave extendido, carcasa ultraligera y faceplate de aluminio.",
     tags: ["18 Ω", "106 dB", "North-of-Neutral"],
     photo: "img/iems/kiwi-ears-cadenza-ii.webp",
     fallbackImage: "img/iems/kiwi-ears-cadenza-ii.svg",
@@ -504,21 +504,21 @@ const IEMS_DATA = [
     },
     signature: "North-of-Neutral / Referencia Madura",
     summary:
-      "Reinterpretación más lineal y controlada del clásico Cadenza, con buen subgrave y ergonomía sobresaliente por $50.",
+      "Evoluciona hacia un perfil más limpio y ordenado que el Cadenza original, manteniendo un subgrave agradable y gran comodidad por $50.",
     soundDetails: {
-      bass: "Subgrave ligeramente elevado que transiciona hacia un medio-grave lineal y rápido.",
+      bass: "Refuerzo moderado en subgrave que pasa hacia un medio-grave rápido y sin retumbo.",
       mids: "Limpios y naturales para voces e instrumentos acústicos.",
-      treble: "Refinado y sin estridencias, priorizando comodidad auditiva."
+      treble: "Controlado y sin picos ásperos, pensado para escuchar sin cansancio."
     },
     pros: [
-      "Carcasa ultraligera y muy cómoda",
-      "Afinación equilibrada cercana a referencia por $50",
-      "Buena extensión de subgrave",
-      "Cable trenzado suave y manejable"
+      "Carcasa ultraligera que apenas se siente puesta",
+      "Tuning equilibrado y maduro por solo $50",
+      "Buena extensión en subgrave para un single-DD económico",
+      "Cable trenzado suave y fácil de guardar"
     ],
     cons: [
-      "No incluye estuche de transporte",
-      "Almohadillas de silicona básicas"
+      "No trae estuche de transporte en la caja",
+      "Las ear tips de serie son sencillas; mejora mucho con puntas de terceros"
     ],
     curvePoints: "0,82 45,80 90,88 140,94 200,92 260,78 320,82 370,80 420,98"
   },
@@ -533,7 +533,7 @@ const IEMS_DATA = [
     tier: "budget",
     featured: false,
     badge: "Metal Budget · 1DD",
-    shortDesc: "Construcción 100% metálica por $35 con cable USB-C DSP opcional, bajos contundentes y 10 pares de puntas.",
+    shortDesc: "Chasis 100 % metálico por $35 con cable USB-C DSP opcional, bajos potentes y 10 pares de ear tips.",
     tags: ["16 Ω", "105 dB", "Basshead Cálido"],
     photo: "img/iems/dunu-titan-x.webp",
     fallbackImage: "img/iems/dunu-titan-x.svg",
@@ -547,22 +547,22 @@ const IEMS_DATA = [
     },
     signature: "Basshead Cálido / Divertido (DSP)",
     summary:
-      "Carcasa metálica por ~$35 con 10 pares de puntas y cable USB-C DSP que potencia el subgrave para música urbana y gaming casual.",
+      "Sorprende por traer carcasa de aleación de zinc, 10 pares de puntas y un cable USB-C DSP que empuja el subgrave para música urbana y uso diario.",
     soundDetails: {
-      bass: "Con el cable USB-C DSP ofrece subgrave profundo y pegada contundente; con cable 3.5mm estándar es más moderado.",
-      mids: "Cálidos en la zona baja con realce en medios-superiores.",
-      treble: "Suaves en agudos bajos con un toque de brillo superior."
+      bass: "Con el cable USB-C DSP pega con fuerza en subgraves; si lo usas con cable 3.5mm analógico suena más contenido.",
+      mids: "Cálidos en la parte baja, con un empujón en medios superiores para que las voces no queden atrás.",
+      treble: "Suaves en la zona baja del agudo y con un pequeño toque de brillo arriba."
     },
     pros: [
-      "Construcción metálica sólida por $35",
-      "Graves potentes con el cable USB-C DSP",
-      "Incluye 10 pares de puntas de silicona",
-      "Buen sellado gracias a sus boquillas alargadas"
+      "Construcción metálica muy resistente por $35",
+      "Graves con mucha pegada al usar el cable USB-C DSP",
+      "Viene con 10 pares de ear tips de silicona",
+      "Boquilla alargada que facilita un buen sellado"
     ],
     cons: [
-      "Ligera coloración en voces masculinas graves",
-      "Funda blanda sin protección rígida",
-      "El cable USB-C no tiene botones de volumen"
+      "Algo de coloración cálida en voces masculinas graves",
+      "Solo incluye una bolsa blanda en lugar de estuche rígido",
+      "El cable USB-C no incorpora botones físicos de volumen"
     ],
     curvePoints: "0,58 45,54 90,64 140,86 200,92 260,68 320,82 370,74 420,96"
   }
@@ -571,7 +571,16 @@ const IEMS_DATA = [
 const IEMS_MAP = Object.fromEntries(IEMS_DATA.map((item) => [item.id, item]));
 
 // =========================================================
-// INICIALIZACIÓN GLOBAL
+// 2. UTILIDAD DE SEGURIDAD PARA TEXTOS INGRESADOS POR USUARIO
+// =========================================================
+function escapeHTML(text) {
+  const div = document.createElement("div");
+  div.textContent = text;
+  return div.innerHTML;
+}
+
+// =========================================================
+// 3. INICIALIZACIÓN GLOBAL AL CARGAR EL DOM
 // =========================================================
 document.addEventListener("DOMContentLoaded", () => {
   highlightActiveNav();
@@ -583,13 +592,12 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 // =========================================================
-// MARCAR ENLACE ACTIVO EN EL MENÚ AUTOMÁTICAMENTE
+// 4. MARCAR ENLACE ACTIVO EN LA BARRA DE NAVEGACIÓN
 // =========================================================
 function highlightActiveNav() {
   const currentPage = window.location.pathname.split("/").pop() || "index.html";
   document.querySelectorAll(".navbar-nav .nav-link").forEach((link) => {
-    const href = link.getAttribute("href");
-    const isActive = href === currentPage;
+    const isActive = link.getAttribute("href") === currentPage;
     link.classList.toggle("active", isActive);
     if (isActive) {
       link.setAttribute("aria-current", "page");
@@ -600,7 +608,7 @@ function highlightActiveNav() {
 }
 
 // =========================================================
-// CAMBIO DE TEMA CLARO / OSCURO
+// 5. ALTERNADOR DE TEMA CLARO / OSCURO CON LOCALSTORAGE
 // =========================================================
 function initThemeToggle() {
   const btnTema = document.getElementById("btnTema");
@@ -612,6 +620,10 @@ function initThemeToggle() {
     localStorage.setItem(storageKey, theme);
     if (btnTema) {
       btnTema.textContent = theme === "dark" ? "Modo Claro" : "Modo Oscuro";
+      btnTema.setAttribute(
+        "aria-label",
+        theme === "dark" ? "Cambiar a modo claro" : "Cambiar a modo oscuro"
+      );
     }
   }
 
@@ -626,7 +638,7 @@ function initThemeToggle() {
 }
 
 // =========================================================
-// RENDERIZADO DEL FEED DESTACADO EN index.html
+// 6. FEED DE RESEÑAS DESTACADAS EN index.html
 // =========================================================
 function renderFeaturedFeed() {
   const container = document.getElementById("featuredReviewsContainer");
@@ -641,7 +653,7 @@ function renderFeaturedFeed() {
         <article class="editorial-feed-item">
           <div class="row g-3 align-items-center">
             <div class="col-sm-4">
-              <img src="${iem.photo}" onerror="this.onerror=null;this.src='${iem.fallbackImage}';" alt="${iem.name}" class="feed-thumb rounded border border-subtle">
+              <img src="${iem.photo}" onerror="this.onerror=null;this.src='${iem.fallbackImage}';" alt="Fotografía de los monitores intraurales ${iem.name}" loading="lazy" class="feed-thumb rounded border border-subtle">
             </div>
             <div class="col-sm-8">
               <span class="kicker-tag d-block mb-1">${iem.badge} &middot; $${iem.price} USD</span>
@@ -659,7 +671,7 @@ function renderFeaturedFeed() {
 }
 
 // =========================================================
-// RENDERIZADO Y FILTRADO DINÁMICO DEL CATÁLOGO (13 IEMs)
+// 7. CATÁLOGO DINÁMICO CON FILTROS, BÚSQUEDA Y ORDENAMIENTO
 // =========================================================
 function renderCatalogGrid() {
   const catalogGrid = document.getElementById("catalogGrid");
@@ -679,7 +691,7 @@ function renderCatalogGrid() {
     const query = (searchInput ? searchInput.value : "").trim().toLowerCase();
     const sortBy = sortSelect ? sortSelect.value : "featured";
 
-    let list = IEMS_DATA.filter((iem) => {
+    const list = IEMS_DATA.filter((iem) => {
       const matchDriver = activeFilters.driver === "all" || iem.driverGroup === activeFilters.driver;
       const matchSig = activeFilters.signature === "all" || iem.signatureGroup === activeFilters.signature;
       const matchTier = activeFilters.tier === "all" || iem.tier === activeFilters.tier;
@@ -697,7 +709,7 @@ function renderCatalogGrid() {
         (iem) => `
         <div class="col-md-6 col-lg-4">
           <article class="editorial-card h-100 d-flex flex-column overflow-hidden">
-            <img src="${iem.photo}" onerror="this.onerror=null;this.src='${iem.fallbackImage}';" class="iem-thumb" alt="${iem.name}">
+            <img src="${iem.photo}" onerror="this.onerror=null;this.src='${iem.fallbackImage}';" class="iem-thumb" loading="lazy" alt="Fotografía de los monitores intraurales ${iem.name}">
             <div class="p-4 d-flex flex-column flex-grow-1">
               <div class="d-flex justify-content-between align-items-center mb-1">
                 <span class="kicker-tag">${iem.badge}</span>
@@ -753,7 +765,7 @@ function renderCatalogGrid() {
 }
 
 // =========================================================
-// MODAL DE FICHA TÉCNICA + COMENTARIOS POR MODELO
+// 8. MODAL DE FICHA TÉCNICA + COMENTARIOS POR MODELO
 // =========================================================
 function initDetailModal() {
   const modalEl = document.getElementById("modalDetalleIem");
@@ -777,7 +789,7 @@ function initDetailModal() {
     bodyEl.innerHTML = `
       <div class="row g-4 align-items-center mb-4">
         <div class="col-md-5">
-          <img src="${iem.photo}" onerror="this.onerror=null;this.src='${iem.fallbackImage}';" alt="${iem.name}" class="img-fluid rounded border border-subtle">
+          <img src="${iem.photo}" onerror="this.onerror=null;this.src='${iem.fallbackImage}';" alt="Fotografía de los monitores intraurales ${iem.name}" class="img-fluid rounded border border-subtle">
         </div>
         <div class="col-md-7">
           <p class="small text-secondary-custom mb-3">${iem.summary}</p>
@@ -806,7 +818,7 @@ function initDetailModal() {
 
       <h3 class="h5 fw-bold mb-2">Curva de Respuesta en Frecuencia (Referencia)</h3>
       <div class="stat-box p-3 mb-4">
-        <svg viewBox="0 0 440 160" class="w-100">
+        <svg viewBox="0 0 440 160" class="w-100" role="img" aria-label="Curva aproximada de respuesta en frecuencia de ${iem.name}">
           <line x1="20" y1="80" x2="420" y2="80" stroke="currentColor" stroke-opacity="0.2" stroke-dasharray="4 4" />
           <polyline fill="none" stroke="#2d6a4f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" points="${iem.curvePoints}" />
           <text x="20" y="150" fill="currentColor" opacity="0.65" font-size="11">20Hz (Sub)</text>
@@ -862,9 +874,11 @@ function initDetailModal() {
       <form id="modalCommentForm" class="mb-3">
         <div class="row g-2">
           <div class="col-sm-4">
+            <label for="modalCommentAuthor" class="visually-hidden">Tu alias</label>
             <input type="text" id="modalCommentAuthor" class="form-control form-control-sm custom-input" placeholder="Tu alias" required>
           </div>
           <div class="col-sm-6">
+            <label for="modalCommentText" class="visually-hidden">Tu comentario</label>
             <input type="text" id="modalCommentText" class="form-control form-control-sm custom-input" placeholder="Tu experiencia con DAC / tips..." required>
           </div>
           <div class="col-sm-2">
@@ -898,10 +912,10 @@ function bindModalComments(iemId) {
         (c) => `
         <div class="reply-item p-2 px-3 small">
           <div class="d-flex justify-content-between">
-            <strong>${c.author}</strong>
-            <span class="mono-label">${c.date}</span>
+            <strong>${escapeHTML(c.author)}</strong>
+            <span class="mono-label">${escapeHTML(c.date)}</span>
           </div>
-          <p class="text-secondary-custom mb-0 mt-1">${c.text}</p>
+          <p class="text-secondary-custom mb-0 mt-1">${escapeHTML(c.text)}</p>
         </div>`
       )
       .join("");
@@ -924,7 +938,7 @@ function bindModalComments(iemId) {
 }
 
 // =========================================================
-// VALIDACIÓN DEL FORMULARIO DE CONTACTO (contacto.html)
+// 9. VALIDACIÓN DEL FORMULARIO DE CONTACTO (contacto.html)
 // =========================================================
 function initContactForm() {
   const form = document.getElementById("formContacto");

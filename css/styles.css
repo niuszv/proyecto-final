@@ -1,3 +1,6 @@
+/* =========================================================
+   1. VARIABLES DE TEMA (CLARO / OSCURO)
+   ========================================================= */
 :root,
 [data-theme="light"] {
   color-scheme: light;
@@ -29,6 +32,9 @@
   --icon-invert: invert(1);
 }
 
+/* =========================================================
+   2. BASE, TIPOGRAFÍA Y UTILIDADES GENERALES
+   ========================================================= */
 html {
   scrollbar-gutter: stable;
   overflow-y: scroll;
@@ -43,13 +49,18 @@ body {
   line-height: 1.68;
 }
 
-h1, h2, h3, .editorial-title, .publication-title {
+h1,
+h2,
+h3,
+.editorial-title,
+.publication-title {
   font-family: 'Newsreader', Georgia, serif;
   letter-spacing: -0.015em;
   color: var(--text-primary);
 }
 
-.mono-label, code {
+.mono-label,
+code {
   font-family: 'JetBrains Mono', monospace;
   font-size: 0.75rem;
   letter-spacing: 0.03em;
@@ -75,6 +86,9 @@ code {
   border-color: var(--border-color) !important;
 }
 
+/* =========================================================
+   3. CABECERA Y NAVEGACIÓN PRINCIPAL
+   ========================================================= */
 .site-header {
   background-color: var(--bg-primary);
   border-bottom: 1px solid var(--border-color);
@@ -149,6 +163,9 @@ code {
   filter: var(--icon-invert);
 }
 
+/* =========================================================
+   4. TARJETAS, FEED EDITORIAL Y CONTENEDORES
+   ========================================================= */
 .editorial-card {
   background-color: var(--bg-surface);
   border: 1px solid var(--border-color);
@@ -183,15 +200,22 @@ code {
   border-left: 1px solid var(--border-color);
 }
 
-.btn-editorial {
-  background-color: var(--text-primary);
-  border: 1px solid var(--text-primary);
-  color: var(--bg-surface);
+/* =========================================================
+   5. BOTONES, ETIQUETAS Y ENLACES
+   ========================================================= */
+.btn-editorial,
+.btn-outline-editorial {
   font-size: 0.875rem;
   font-weight: 500;
   border-radius: 999px;
   padding: 0.45rem 1.2rem;
   white-space: nowrap;
+}
+
+.btn-editorial {
+  background-color: var(--text-primary);
+  border: 1px solid var(--text-primary);
+  color: var(--bg-surface);
 }
 
 .btn-editorial:hover {
@@ -204,11 +228,6 @@ code {
   background-color: transparent;
   border: 1px solid var(--border-color);
   color: var(--text-primary);
-  font-size: 0.875rem;
-  font-weight: 500;
-  border-radius: 999px;
-  padding: 0.45rem 1.2rem;
-  white-space: nowrap;
 }
 
 .btn-outline-editorial:hover {
@@ -262,27 +281,28 @@ code {
   text-decoration: underline;
 }
 
-/* Imágenes del catálogo, feed y carrusel (adaptadas tanto a fotos reales como SVG) */
-.carousel-svg {
-  height: 290px;
+/* =========================================================
+   6. IMÁGENES DE PRODUCTO Y CARRUSEL DESTACADO
+   ========================================================= */
+.carousel-svg,
+.iem-thumb,
+.feed-thumb {
   width: 100%;
   object-fit: cover;
   background-color: var(--bg-subtle);
 }
 
+.carousel-svg {
+  height: 290px;
+}
+
 .iem-thumb {
   height: 205px;
-  width: 100%;
-  object-fit: cover;
-  background-color: var(--bg-subtle);
   border-bottom: 1px solid var(--border-color);
 }
 
 .feed-thumb {
   height: 155px;
-  width: 100%;
-  object-fit: cover;
-  background-color: var(--bg-subtle);
 }
 
 #carruselDestacados {
@@ -364,6 +384,9 @@ code {
   filter: invert(0);
 }
 
+/* =========================================================
+   7. FORMULARIOS, MODALES, ACORDEÓN, TABLAS Y FOOTER
+   ========================================================= */
 .custom-input {
   background-color: var(--bg-surface);
   border: 1px solid var(--border-color);
@@ -443,6 +466,9 @@ code {
   border-top: 1px solid var(--border-color);
 }
 
+/* =========================================================
+   8. DISEÑO RESPONSIVO (MÓVIL, TABLET Y ESCRITORIO)
+   ========================================================= */
 @media (max-width: 991.98px) {
   .sidebar-divider {
     border-left: none;
@@ -456,6 +482,7 @@ code {
   .publication-title {
     font-size: 1.85rem;
   }
+
   .carousel-svg {
     height: 200px;
   }

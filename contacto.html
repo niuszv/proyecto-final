@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Envía tu reseña de audífonos IEM, sugiere un modelo para analizar o contacta con la redacción de Foro IEM.">
+  <meta name="description" content="Envía tu reseña de audífonos IEM, sugiere un modelo para analizar o contacta con Foro IEM.">
   <title>Enviar Reseña &amp; Contacto | Foro IEM</title>
   <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -34,7 +34,7 @@
             <li class="nav-item"><a class="nav-link" href="catalogo.html">Reseñas IEM</a></li>
             <li class="nav-item"><a class="nav-link" href="recursos.html">Guías &amp; Tecnología</a></li>
             <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
-            <li class="nav-item"><a class="nav-link" href="contacto.html">Enviar Reseña</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="contacto.html">Enviar Reseña</a></li>
           </ul>
           <div class="d-flex align-items-center gap-2 my-2 my-lg-0">
             <a href="contacto.html" class="btn btn-editorial">Escribir en el foro</a>
@@ -48,10 +48,10 @@
   <main>
     <section class="py-5 border-bottom border-subtle">
       <div class="container">
-        <span class="kicker-tag d-block mb-2">PARTICIPACIÓN Y CONTACTO</span>
-        <h1 class="display-6 fw-bold mb-2">Publica tu Reseña o Sugiere un Modelo</h1>
+        <span class="kicker-tag d-block mb-2">COMUNIDAD Y CONTACTO</span>
+        <h1 class="display-6 fw-bold mb-2">Comparte tu Reseña o Sugiere un Modelo</h1>
         <p class="lead text-secondary-custom col-lg-8 mb-0">
-          Completa el formulario para enviar una reseña comunitaria verificada, solicitar la medición de un IEM o comunicarte con el equipo editorial.
+          Cuéntanos cómo te fue con tus IEM, pide que analicemos algún modelo nuevo o escríbenos si tienes dudas sobre DACs o ecualización.
         </p>
       </div>
     </section>
@@ -66,53 +66,53 @@
               <form id="formContacto" novalidate>
                 <div class="row g-3">
                   <div class="col-md-6">
-                    <label for="nombreUsuario" class="form-label small fw-semibold">Nombre o Alias del Foro *</label>
+                    <label for="nombreUsuario" class="form-label small fw-semibold">Nombre o Alias *</label>
                     <input type="text" class="form-control custom-input" id="nombreUsuario" placeholder="Ej. Mateo_HiFi" required>
-                    <div class="invalid-feedback">Ingresa un nombre o alias de al menos 3 caracteres.</div>
+                    <div class="invalid-feedback">Escribe un nombre o alias de al menos 3 caracteres.</div>
                   </div>
 
                   <div class="col-md-6">
                     <label for="correoUsuario" class="form-label small fw-semibold">Correo Electrónico *</label>
                     <input type="email" class="form-control custom-input" id="correoUsuario" placeholder="usuario@dominio.com" required>
-                    <div class="invalid-feedback">Ingresa un correo electrónico válido.</div>
+                    <div class="invalid-feedback">Escribe un correo electrónico válido.</div>
                   </div>
 
                   <div class="col-md-6">
-                    <label for="tipoAporte" class="form-label small fw-semibold">Tipo de Envío *</label>
+                    <label for="tipoAporte" class="form-label small fw-semibold">Motivo del Mensaje *</label>
                     <select class="form-select custom-input" id="tipoAporte" required>
                       <option value="">Selecciona una opción...</option>
                       <option value="Reseña de usuario">Enviar reseña de un IEM</option>
-                      <option value="Sugerencia de análisis">Sugerir modelo para medición</option>
-                      <option value="Consulta técnica">Consulta sobre DAC / PEQ / Tips</option>
-                      <option value="Colaboración editorial">Colaboración en el foro</option>
+                      <option value="Sugerencia de análisis">Sugerir modelo para revisar</option>
+                      <option value="Consulta técnica">Duda sobre DAC / PEQ / Ear Tips</option>
+                      <option value="Colaboración editorial">Colaborar en el foro</option>
                     </select>
-                    <div class="invalid-feedback">Selecciona el tipo de envío.</div>
+                    <div class="invalid-feedback">Elige una opción de la lista.</div>
                   </div>
 
                   <div class="col-md-6">
-                    <label for="modeloIem" class="form-label small fw-semibold">Modelo de IEM y DAC utilizado *</label>
-                    <input type="text" class="form-control custom-input" id="modeloIem" placeholder="Ej. Juzear Defiant + DAC USB-C" required>
-                    <div class="invalid-feedback">Indica el modelo de audífono o equipo relacionado.</div>
+                    <label for="modeloIem" class="form-label small fw-semibold">Modelo de IEM y Fuente *</label>
+                    <input type="text" class="form-control custom-input" id="modeloIem" placeholder="Ej. Juzear Defiant + Dongle USB-C" required>
+                    <div class="invalid-feedback">Indica el modelo de audífono o equipo.</div>
                   </div>
 
                   <div class="col-12">
-                    <label for="mensajeDetalle" class="form-label small fw-semibold">Reseña o Mensaje Detallado *</label>
-                    <textarea class="form-control custom-input" id="mensajeDetalle" rows="5" placeholder="Describe tus impresiones sobre graves, medios, agudos, escena sonora y comodidad (mínimo 25 caracteres)..." required></textarea>
-                    <div class="invalid-feedback">El mensaje debe contener al menos 25 caracteres para ser publicado.</div>
+                    <label for="mensajeDetalle" class="form-label small fw-semibold">Tu Reseña o Consulta *</label>
+                    <textarea class="form-control custom-input" id="mensajeDetalle" rows="5" placeholder="Cuéntanos qué te parecieron los graves, voces, agudos y comodidad (mínimo 25 caracteres)..." required></textarea>
+                    <div class="invalid-feedback">Escribe al menos 25 caracteres para poder enviarlo.</div>
                   </div>
 
                   <div class="col-12">
                     <div class="form-check">
                       <input class="form-check-input" type="checkbox" id="aceptoNormas" required>
                       <label class="form-check-label small text-secondary-custom" for="aceptoNormas">
-                        Confirmo que esta opinión refleja mi experiencia real de escucha y cumple las normas de la comunidad.
+                        Confirmo que esta opinión está basada en mi experiencia real de escucha.
                       </label>
-                      <div class="invalid-feedback">Debes aceptar las normas antes de enviar.</div>
+                      <div class="invalid-feedback">Marca esta casilla antes de enviar.</div>
                     </div>
                   </div>
 
                   <div class="col-12 pt-2 d-flex flex-wrap gap-2">
-                    <button type="submit" class="btn btn-editorial">Enviar aporte al foro</button>
+                    <button type="submit" class="btn btn-editorial">Enviar aporte</button>
                     <button type="reset" id="btnLimpiarForm" class="btn btn-outline-editorial">Limpiar campos</button>
                   </div>
                 </div>
@@ -122,20 +122,20 @@
 
           <aside class="col-lg-4 sidebar-divider ps-lg-4">
             <div class="editorial-card p-4 mb-4">
-              <span class="kicker-tag d-block mb-2">CANALES DIRECTOS</span>
-              <h2 class="h4 fw-bold mb-3">Contacto de Redacción</h2>
+              <span class="kicker-tag d-block mb-2">CONTACTO DIRECTO</span>
+              <h2 class="h4 fw-bold mb-3">Redacción Foro IEM</h2>
               <ul class="list-unstyled small text-secondary-custom d-flex flex-column gap-2 mb-0">
-                <li><strong>Correo editorial:</strong> contacto@foroiem.org</li>
-                <li><strong>Tiempo de revisión:</strong> 24 a 48 horas hábiles</li>
-                <li><strong>Formato de gráficas:</strong> CSV / TXT compatible con REW</li>
+                <li><strong>Correo:</strong> contacto@foroiem.org</li>
+                <li><strong>Respuesta habitual:</strong> 24 a 48 horas</li>
+                <li><strong>Gráficas aceptadas:</strong> Archivos CSV / TXT de REW</li>
               </ul>
             </div>
 
             <div class="editorial-card p-4">
-              <span class="kicker-tag d-block mb-2">CONSEJO DE REDACCIÓN</span>
-              <h2 class="h4 fw-bold mb-2">¿Qué hace útil a una reseña?</h2>
+              <span class="kicker-tag d-block mb-2">CONSEJO ÚTIL</span>
+              <h2 class="h4 fw-bold mb-2">¿Cómo escribir una buena reseña?</h2>
               <p class="small text-secondary-custom mb-0">
-                Menciona canciones de referencia concretas, el tamaño de las almohadillas que usaste y con qué otro IEM conocido lo compararías en escena y balance tonal.
+                Menciona qué canciones usaste para probarlos, qué almohadillas te dieron mejor sellado y con qué otro IEM los compararías.
               </p>
             </div>
           </aside>
